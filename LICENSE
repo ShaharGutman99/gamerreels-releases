@@ -1,0 +1,15 @@
+Copyright (c) 2026 Shahar Gutman. All rights reserved.
+
+GamerReel is proprietary software, not open source. Its source code is not
+published, and nothing in this repository licenses it.
+
+Each installer released here may be used only under the GamerReel Beta
+Licence, which that installer shows and asks you to accept before it installs
+anything. The current version is published at https://gamerreel.com/terms/
+
+GamerReel includes open-source software, and each part keeps its own licence.
+They are listed in THIRD-PARTY-NOTICES.txt, installed with GamerReel, and the
+ffmpeg folder installed with it holds FFmpeg's licence and says how to get its
+source.
+
+Questions: support@gamerreel.com

@@ -121,7 +121,8 @@ an issue for it.
 
 ## Legal
 
-During the beta, GamerReel is free to use under the
+GamerReel is proprietary software, not open source; see [LICENSE](LICENSE).
+During the beta it is free to use under the
 [beta licence](https://gamerreel.com/terms/), which the installer shows before
 it installs anything. GamerReel includes open-source software, listed in
 `resources\THIRD-PARTY-NOTICES.txt` in its install folder.
