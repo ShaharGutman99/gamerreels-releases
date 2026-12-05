@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Join the beta
+    url: https://gamerreel.com/#join
+    about: GamerReel is in a closed beta. Leave your email, and the installer comes to you when there is a place for you.
+  - name: Something private? Email support@gamerreel.com
+    url: https://github.com/ShaharGutman99/gamerreels-releases#found-a-problem-have-an-idea
+    about: For a licence, your account or a clip you'd rather not post in public.
+  - name: Security problem
+    url: https://github.com/ShaharGutman99/gamerreels-releases/blob/main/SECURITY.md
+    about: Please don't post it here. This page explains how to report it privately.

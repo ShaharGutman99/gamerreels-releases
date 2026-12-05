@@ -1,0 +1,120 @@
+name: Something is broken
+description: An error, a crash, a clip that never finishes, or a button that does nothing.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **Issues are public**, so leave out your email, licence key, and anything else you'd rather keep private. For those, email support@gamerreel.com.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The error message if there was one, word for word.
+      placeholder: I saved a clip, it showed "Cutting" for ten minutes, then "Failed".
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen?
+      description: The steps that lead to it, if you know them. "It happened once" is useful too.
+      placeholder: |
+        1. Open the Editor on a clip
+        2. Drop the second moment
+        3. Click Render
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in GamerReel?
+      options:
+        - Installing or updating
+        - First-run setup
+        - Watch folders (a clip wasn't picked up)
+        - Cutting (stuck, failed or very slow)
+        - Captions
+        - Framing (crop, HUD or facecam)
+        - Editor and timeline
+        - YouTube sign-in or upload
+        - Settings or game profiles
+        - Somewhere else
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: GamerReel version
+      description: Find it under Windows Settings → Apps → Installed apps → GamerReel. Updates install when you quit GamerReel, so it's worth restarting it once and checking that the problem is still there.
+      placeholder: "0.2.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gpu
+    attributes:
+      label: Graphics card
+      options:
+        - NVIDIA
+        - AMD
+        - Intel
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: recorder
+    attributes:
+      label: Recorder
+      description: The app that saved the clip.
+      options:
+        - NVIDIA App (ShadowPlay)
+        - AMD ReLive
+        - Xbox Game Bar
+        - OBS
+        - Medal
+        - Something else
+        - Not about a clip
+    validations:
+      required: false
+
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      placeholder: Rust
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Paste `%APPDATA%\GamerReel\logs\main.log` into the File Explorer address bar to open the log, then drag the file here. `main.1.log` beside it is the session before. **Read it first:** it shows your Windows user name in folder paths and the names of your clips. Edit out anything you don't want public.
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: A screenshot of the error or the Settings → About section helps. Drag images here.
+    validations:
+      required: false

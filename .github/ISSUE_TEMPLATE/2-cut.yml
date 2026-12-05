@@ -1,0 +1,103 @@
+name: The cut kept the wrong part
+description: The Short missed the play, kept a menu or a death screen, or cut a moment off too early.
+labels: ["cut quality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Choosing which seconds make the Short is the hardest part of GamerReel, and reports like this one are what improve it. Times from the recording help most.
+
+        **Please don't attach the recording here.** Issues are public. If you're happy to share the clip privately, tick the box at the bottom and we'll email you.
+
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      placeholder: Escape from Tarkov
+    validations:
+      required: true
+
+  - type: input
+    id: length
+    attributes:
+      label: How long was the recording?
+      placeholder: "5:00"
+    validations:
+      required: false
+
+  - type: textarea
+    id: missed
+    attributes:
+      label: What did the Short leave out?
+      description: Times in the recording and what happened there.
+      placeholder: |
+        2:10 to 2:25, a 1v3 at the gas station, the whole reason I saved the clip.
+    validations:
+      required: false
+
+  - type: textarea
+    id: kept
+    attributes:
+      label: What did the Short keep that it shouldn't have?
+      description: In the Editor, each kept moment shows a score and the reason it was kept. Copy those in if you can.
+      placeholder: |
+        0:40 to 0:52, the inventory screen. The Editor said "loudness; speech".
+    validations:
+      required: false
+
+  - type: dropdown
+    id: talking
+    attributes:
+      label: Were you talking during the play?
+      description: Speech counts toward the choice and makes the captions, so this changes what GamerReel sees.
+      options:
+        - Yes, most of the time
+        - A little
+        - Not at all
+        - A friend was, on voice chat
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ai
+    attributes:
+      label: The AI pass (Settings → AI)
+      options:
+        - "Off"
+        - "On"
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: settings
+    attributes:
+      label: Anything you changed in Settings → Cutting?
+      placeholder: Target length 30 seconds, effects off.
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: GamerReel version
+      description: Find it under Windows Settings → Apps → Installed apps → GamerReel.
+      placeholder: "0.2.3"
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: A screenshot of the Editor's timeline shows us the whole cut at once. Drag images here.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: share
+    attributes:
+      label: Sharing the clip
+      options:
+        - label: You can email me about sending this recording privately. It would only be used to improve how GamerReel chooses moments.
+          required: false

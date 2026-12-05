@@ -1,0 +1,44 @@
+name: An idea
+description: Something you wish GamerReel did, or did differently.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: The thing you want to end up with, more than the button that would do it.
+      placeholder: I post the same Short to TikTok and want to skip renaming every file.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      placeholder: Let me set a file name pattern, like game-date-title.mp4.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of GamerReel?
+      options:
+        - Choosing the moments
+        - Captions
+        - Framing (crop, HUD or facecam)
+        - Editor and timeline
+        - YouTube upload
+        - Other platforms
+        - Pricing or Pro
+        - Something new
+    validations:
+      required: true
+
+  - type: input
+    id: games
+    attributes:
+      label: Games you play
+      placeholder: Rust, Valorant
+    validations:
+      required: false
